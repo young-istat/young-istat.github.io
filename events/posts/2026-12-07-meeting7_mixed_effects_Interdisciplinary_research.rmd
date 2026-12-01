@@ -1,0 +1,55 @@
+---
+author: Nastaran Sharifian
+date: "2026-11-28T11:21:26+02:00"
+summary: "Mixed Effects: The Benefits of Interdisciplinary Research "
+type: postevent
+tags:
+- post
+title: 7th Young-ISA Meeting
+---
+
+**Date:** Monday December 7th, 2026 <br>
+**Location:** [Riddel Hall](https://maps.app.goo.gl/MqXtNNHpr18ionLM8), Queen’s University Belfast <br>
+**Time:** 9 am - 5 pm GMT <br>
+**Theme of the event:** Mixed Effects: The Benefits of Interdisciplinary Research <br>
+
+The **Young Statisticians' Section of the <a href="https://istat.ie/" target="_blank">Irish Statistical Association**</a> (Young-ISA) was formed in 2019 with the objectives of creating and cultivating a network of career-young statisticians across Ireland, supporting their professional development and providing a link to the Irish Statistical Association.</p>
+
+This event is the 7th Young-ISA meeting that will bring together many career-young statisticians in Ireland to focus on **Mixed Effects: The Benefits of Interdisciplinary Research**. This event offers early career researchers and PhD students an excellent opportunity to gain insights into advancing their careers in academia. We will host **three keynote talks** where keynote speakers will share their perspectives on **interdisciplinary research, and discuss the opportunities and challenges for statisticians**.
+
+There will also be a series of short research talks delivered by career-young researchers from different Irish universities, as well as a round table discussion with our keynote speakers on the theme of the event, with the opportunity for audience questions.
+
+Networking Activity:
+This year’s event will dedicate of one of its sessions to a structured networking activity, offering participants the opportunity to engage in small-group discussions on key topics within the theme and to build professional connections with peers and experts.
+
+**Poster Session:**
+We are delighted to announce that this year we will have an online poster session held on the Young-ISA LinkedIn. To take part in the poster competition please email your poster and abstract to **young.istat@gmail.com** during the period Monday November 30th to Friday December  4th (deadline 5pm). All posters received during this period will be posted on the Young-ISA LinkedIn account and considered for the poster prize of €100. The winner will be announced at the event on December 7st.  
+
+
+
+### Invited Speakers
+
+[Adele Marshall](https://www.qub.ac.uk/schools/SchoolofMathematicsandPhysics/Study/PostgraduateResearch/find-a-phd-supervisor/professor-adele-marshall.html), School of Mathematics and Physics, Queen's University Belfast. <br>
+
+[Rafael de Andrade Moral](https://www.maynoothuniversity.ie/faculty-science-engineering/our-people/rafael-de-andrade-moral), Department of Mathematics and Statistics, Maynooth University.  <br>
+
+[Sally McClean](https://research.universityofgalway.ie/en/persons/andrew-simpkin-3/), School of Computing, Ulster University.  <br>
+
+
+### Programme
+ 
+**The full program is available [here](/events/posts/7th_Young_ISA_Meeting_QUB.pdf).**
+
+
+### Registration
+The event is **free to attend for ISA members**. If you attended CASI in 2026 you are already an ISA member. If you are not yet a member, click [here](https://istat.ie/n2020/join-isa/) (membership is free for students).
+
+To register for the event please use the Eventbrite link [here](https://www.eventbrite.ie/e/7th-young-isa-meeting-tickets-2003301086477).
+
+
+
+<br>
+<br>
+<br>
+
+Category: [<u>Events</u>](/events/)
